@@ -43,3 +43,5 @@ ollama-models/
 # Claude Dev Workflow - ignore working files, keep context
 workflow/logs/
 workflow/scratchpad/
+# Locally generated TLS certificates (run scripts/generate-ssl.sh)
+nginx/ssl/*.pem
